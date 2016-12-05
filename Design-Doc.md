@@ -14,4 +14,16 @@ RockDrop is a 2D endless runner which features an object floating down the strea
 * Android (1080x1920) - The initial max compression size for the sprites will be 2048, so only devices that can handle that will be supported.
 * iOS (4:3) - This will be the first port. The game will be optimized for iPad with the 4:3 aspect ratio and will slim down to 9:16 for iPhones.
 
+# **MONETIZATION **(HYPOTHETICAL)
+* Free-To-Play with Unity Ads.
+* Purchases - Remove Ads ($0.99) and packs of floaty objects (Leaves, Rubber Duck, etc)
+
+# **PROJECT SCOPE**
+* Costs ($0)
+     * Unity is free until a certain amount of revenue is reached.
+     * Art assets will be sourced from the Unity Asset Store and different websites.
+* Deadlines
+     * Alpha (12/14/16)
+     * Beta (1/14/17)
+     * Release (1/31/17)
  
